@@ -1,0 +1,91 @@
+[
+  {
+    "id": "society-pro",
+    "category": "software",
+    "status": "In Progress",
+    "badge": "Software · Full Stack",
+    "title": "SocietyPro — Smart Society Management",
+    "summary": "A role-based digital platform built to simplify daily housing society operations including maintenance tracking, visitor logs, complaints, and announcements.",
+    "featured": true,
+    "mainImage": "assets/images/projects/society-dashboard.png",
+    "screenshots": [
+      "assets/images/projects/society-dashboard.png",
+      "assets/images/projects/society-overview.png",
+      "assets/images/projects/society-login.jpg"
+    ],
+    "features": [
+      "Mobile number and OTP-based login supporting Super Admin, Society Admin, Owner, Tenant, and Guard roles",
+      "Platform Overview panel to manage multiple societies, flats, users, and revenue tracking",
+      "Real-time visitor status (Inside / Pending / Exited), complaint workflow, and society announcements"
+    ],
+    "stack": ["Java", "Spring Boot", "MySQL", "HTML", "CSS", "JavaScript"],
+    "github": "https://github.com/geeta-vmv",
+    "demo": ""
+  },
+  {
+    "id": "personal-finance-tracker",
+    "category": "software",
+    "status": "In Progress",
+    "badge": "Software · Web App",
+    "title": "Personal Finance Tracker",
+    "summary": "A web application for recording daily income and expenses, monitoring savings, and reviewing cashflow trends in one clean dashboard.",
+    "featured": true,
+    "mainImage": "assets/images/projects/finance-dashboard.png",
+    "screenshots": [
+      "assets/images/projects/finance-dashboard.png",
+      "assets/images/projects/finance-register.jpg"
+    ],
+    "features": [
+      "User account creation and authentication flow for personal financial data",
+      "Quick entry for income and expense transactions organized by category",
+      "Net balance tracking, savings rate overview, cashflow comparison, and CSV export"
+    ],
+    "stack": ["Java", "Spring Boot", "MySQL", "HTML", "CSS", "JavaScript"],
+    "github": "https://github.com/geeta-vmv",
+    "demo": ""
+  },
+  {
+    "id": "task-tracker",
+    "category": "software",
+    "status": "In Progress",
+    "badge": "Full Stack · React + Spring Boot",
+    "title": "Task Tracker — Full-Stack CRUD Application",
+    "summary": "A responsive task management dashboard connected to a Spring Boot REST API and MySQL database to create, track, complete, and delete daily tasks.",
+    "featured": true,
+    "mainImage": "assets/images/projects/task-tracker-dashboard.png",
+    "screenshots": [
+      "assets/images/projects/task-tracker-dashboard.png",
+      "assets/images/projects/task-tracker-react.jpg"
+    ],
+    "features": [
+      "Live summary cards showing total, pending, and completed task counts",
+      "RESTful CRUD operations tested with Spring Boot backend and React UI",
+      "Quick task actions to mark tasks done, undo completion, or remove entries"
+    ],
+    "stack": ["React", "JavaScript", "Java", "Spring Boot", "MySQL", "CSS"],
+    "github": "https://github.com/geeta-vmv",
+    "demo": ""
+  },
+  {
+    "id": "samgeet-portfolio",
+    "category": "website",
+    "status": "In Progress",
+    "badge": "Website · Artist Portal",
+    "title": "Samgeet — Flute Artist & Classes Website",
+    "summary": "A clean Marathi-language portfolio and enquiry website showcasing flute performance videos, class information, and direct WhatsApp contact for bookings.",
+    "featured": false,
+    "mainImage": "assets/images/projects/samgeet-hero.png",
+    "screenshots": [
+      "assets/images/projects/samgeet-hero.png",
+      "assets/images/projects/samgeet-contact.jpg"
+    ],
+    "features": [
+      "Hero showcase featuring embedded flute performance video playback",
+      "Dedicated contact page with booking details and direct WhatsApp enquiry button",
+      "Clean, responsive Marathi interface tailored for live show and class enquiries"
+    ],
+    "stack": ["HTML", "CSS", "JavaScript"],
+    "github": "https://github.com/geeta-vmv",
+    "demo": ""
+  }
+]
